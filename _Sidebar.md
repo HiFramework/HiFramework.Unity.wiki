@@ -17,3 +17,4 @@
 - Ticker组件
 
 ### 组件扩展
+[组件扩展](https://github.com/hiramtan/HiFramework_unity/wiki/%E7%BB%84%E4%BB%B6%E6%89%A9%E5%B1%95)
