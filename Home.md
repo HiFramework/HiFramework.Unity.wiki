@@ -1,5 +1,4 @@
 Welcome to the HiFramework_unity wiki!
-# HiFramework_unity
 
 在项目初始化时启动框架:
 ```csharp
@@ -24,10 +23,10 @@ Welcome to the HiFramework_unity wiki!
 
 整个框架分为:
 - Components:
-组件系统,用户可添加自己的组件
+组件系统(用户可添加自己的组件)
 
 - Extensions:
-扩展逻辑,用户可添加自己的逻辑
+扩展逻辑(用户可添加自己的逻辑)
 
 - Core:
 核心功能
