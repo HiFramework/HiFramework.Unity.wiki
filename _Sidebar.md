@@ -12,6 +12,7 @@
 - [单例](https://github.com/hiramtan/HiFramework_unity/wiki/%E5%8D%95%E4%BE%8B)
 - [网络模块](https://github.com/hiramtan/HiFramework_unity/wiki/%E7%BD%91%E7%BB%9C%E6%A8%A1%E5%9D%97)
 - [自定义浮点数](https://github.com/hiramtan/HiFramework_unity/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B5%AE%E7%82%B9%E6%95%B0)
+- 跨平台输入
 ## Core
 - 框架基础逻辑
 - 组件维护
